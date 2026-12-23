@@ -1,0 +1,44 @@
+.card {
+  text-align: center;
+}
+
+.card__img {
+  width: 376px;
+  height: 377px;
+}
+
+.card__title {
+  margin-top: 24px;
+  font-family: "Lora", serif;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.card__prices {
+  margin-top: 27px;
+  line-height: 34px;
+}
+
+.card__old {
+  margin-right: 13px;
+  color: #a8d8dc;
+  font-size: 20px;
+}
+
+.card__new {
+  color: #316480;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.card__button {
+  margin-top: 24px;
+  width: 186px;
+  height: 49px;
+  border: none;
+  background-color: #a8d8dc;
+  color: #111;
+  font-family: inherit;
+  font-size: 17px;
+  cursor: pointer;
+}

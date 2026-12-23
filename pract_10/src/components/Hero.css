@@ -1,0 +1,49 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 75px 248px;
+}
+
+.hero__content {
+  width: 470px;
+}
+
+.hero__subtitle {
+  font-family: "Lora", serif;
+  font-size: 30px;
+}
+
+.hero__title {
+  margin-top: 25px;
+  font-family: "Lora", serif;
+  font-size: 120px;
+  font-weight: 400;
+  line-height: 120px;
+}
+
+.hero__text {
+  margin-top: 25px;
+  font-size: 25px;
+  line-height: 50px;
+}
+
+.hero__button {
+  margin-top: 33px;
+  width: 257px;
+  height: 71px;
+  border: none;
+  background-color: #6c8d90;
+  box-shadow: 8px 8px 0 #bcdcec;
+  color: white;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero__img {
+  width: 903px;
+  height: 881px;
+  object-fit: cover;
+}

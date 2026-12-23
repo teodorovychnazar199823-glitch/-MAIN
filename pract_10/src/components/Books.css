@@ -1,0 +1,28 @@
+.books {
+  padding: 75px 248px;
+  background-color: #f6fbfc;
+}
+
+.books__subtitle {
+  font-family: "Lora", serif;
+  font-size: 30px;
+  text-align: center;
+}
+
+.books__title {
+  margin-top: 20px;
+  font-family: "Lora", serif;
+  font-size: 70px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.books__list {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 376px);
+  justify-content: space-between;
+  row-gap: 80px;
+  padding: 37px 49px 43px;
+  background-color: white;
+}
