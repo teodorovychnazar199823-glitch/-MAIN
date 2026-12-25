@@ -1,0 +1,70 @@
+.timer {
+  padding: 24px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 8%);
+}
+
+.timer__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.timer__time {
+  font-size: clamp(44px, 11vw, 84px);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.timer__buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.timer__button {
+  width: 104px;
+  height: 104px;
+  border: none;
+  border-radius: 50%;
+  background: #0f7a70;
+  color: white;
+  font-size: 14px;
+}
+
+.timer__button:hover {
+  background: #0c655d;
+}
+
+.timer__button--delete {
+  background: #b8433c;
+}
+
+.timer__button--delete:hover {
+  background: #983730;
+}
+
+.timer__title {
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.timer__bar {
+  height: 20px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #cfd4d3;
+}
+
+.timer__fill {
+  height: 100%;
+  background: #18a79c;
+  transition: width 1s linear;
+}
+
+.timer__button:disabled {
+  background: #8b9392;
+  cursor: default;
+}

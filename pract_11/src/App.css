@@ -1,0 +1,16 @@
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.page__title {
+  margin-bottom: 24px;
+  font-size: 36px;
+}
+
+.page__list {
+  display: grid;
+  gap: 20px;
+  margin-top: 28px;
+}
