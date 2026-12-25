@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: #f5f7fa;
+  color: #0f1b2d;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  color: inherit;
+  font: inherit;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #0277b5;
+  border-radius: 8px;
+  background: #0277b5;
+  color: white;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #02639a;
+}
+
+.button--light {
+  border-color: #cbd4df;
+  background: white;
+  color: #0f1b2d;
+}
+
+.button--light:hover {
+  background: #edf1f5;
+}
+
+.button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #e8eef5;
+  font-size: 13px;
+}
+
+.error {
+  padding: 14px;
+  border: 1px solid #f1b8b8;
+  border-radius: 8px;
+  background: #fdeeee;
+  color: #9b1c1c;
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  margin: 100px auto;
+  border: 5px solid #cbd4df;
+  border-top-color: #0277b5;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

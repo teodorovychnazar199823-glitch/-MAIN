@@ -1,0 +1,10 @@
+.not-found {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  padding: 60px 20px;
+}
+
+.not-found__title {
+  font-size: 80px;
+}

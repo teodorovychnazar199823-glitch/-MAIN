@@ -1,0 +1,14 @@
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.movies__empty {
+  padding: 60px 20px;
+  border: 1px solid #dfe5ec;
+  border-radius: 12px;
+  background: white;
+  font-size: 20px;
+  text-align: center;
+}

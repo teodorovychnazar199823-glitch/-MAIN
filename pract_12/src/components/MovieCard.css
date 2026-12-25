@@ -1,0 +1,75 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #dfe5ec;
+  border-radius: 12px;
+  background: white;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card:hover {
+  box-shadow: 0 6px 18px rgb(15 27 45 / 15%);
+}
+
+.card__img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  background: #dfe5ec;
+  object-fit: cover;
+}
+
+.card__img--empty {
+  display: grid;
+  place-items: center;
+  color: #5b6879;
+}
+
+.card__rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.card__content {
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+}
+
+.card__title {
+  font-size: 18px;
+}
+
+.card__info {
+  color: #5b6879;
+  font-size: 14px;
+}
+
+.card__text {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.card--loading {
+  aspect-ratio: 1 / 2;
+  background: #e3e8ee;
+  animation: loading 1s infinite alternate;
+}
+
+@keyframes loading {
+  to {
+    opacity: 0.4;
+  }
+}
